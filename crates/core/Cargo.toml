@@ -19,7 +19,7 @@ path = "src/lib.rs"
 anyhow = "1"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
-mdns-sd = "0.21"
+mdns-sd = "0.22"
 dirs = "7"
 sys-locale = "0.3"
 # HTTP für Razer Chroma (localhost) und Nanoleaf (LAN); kein TLS nötig
