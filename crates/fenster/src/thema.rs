@@ -115,7 +115,11 @@ pub fn anwenden(ctx: &egui::Context, thema: Thema) {
     v.popup_shadow = egui::Shadow::NONE;
     v.extreme_bg_color = f.bg_input;
     v.faint_bg_color = f.bg_raised;
+    // egui 0.38 fasst Code-Flächen in `Visuals::code` zusammen: Fläche,
+    // Rahmen, Ecken und Schriftfarbe. Die Ecken kommen aus dem Token wie
+    // überall sonst, nicht aus egui's Standardrundung.
     v.code.bg_color = f.bg_input;
+    v.code.corner_radius = ecke;
     v.hyperlink_color = f.accent_default;
     v.warn_fg_color = f.status_warn;
     v.error_fg_color = f.status_error;
