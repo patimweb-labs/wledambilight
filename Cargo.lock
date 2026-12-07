@@ -5058,7 +5058,7 @@ dependencies = [
 
 [[package]]
 name = "wled-ambilight"
-version = "0.7.1"
+version = "0.7.2"
 dependencies = [
  "libc",
  "winresource",
@@ -5068,7 +5068,7 @@ dependencies = [
 
 [[package]]
 name = "wled-ambilight-core"
-version = "0.7.1"
+version = "0.7.2"
 dependencies = [
  "anyhow",
  "ashpd",
@@ -5088,7 +5088,7 @@ dependencies = [
 
 [[package]]
 name = "wled-ambilight-fenster"
-version = "0.7.1"
+version = "0.7.2"
 dependencies = [
  "eframe",
  "egui",
