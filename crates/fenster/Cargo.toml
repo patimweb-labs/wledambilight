@@ -31,7 +31,7 @@ ksni = { version = "0.3", features = ["blocking"] }
 
 # Tray unter Windows (Infobereich) und macOS (Menüleiste).
 [target.'cfg(any(target_os = "windows", target_os = "macos"))'.dependencies]
-tray-icon = "0.27"
+tray-icon = "0.28"
 
 [dev-dependencies]
 egui_kittest = { version = "0.37", features = ["snapshot", "wgpu"] }
