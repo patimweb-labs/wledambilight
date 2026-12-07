@@ -3621,9 +3621,9 @@ checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
 
 [[package]]
 name = "screencapturekit"
-version = "12.0.0"
+version = "12.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b5f891b0db00740f80bf876cfb83ae67c1484924be9cbf9d1b4aee87b1511108"
+checksum = "8cdad9dcfaa0590b9c4ac350775cd29570c5502d0d41c9c120f67645aae98493"
 dependencies = [
  "apple-cf",
  "apple-metal",

@@ -39,6 +39,8 @@ tokio = { version = "1", features = ["rt", "macros", "time"] }
 windows-capture = "2"
 windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
 
-# macOS: ScreenCaptureKit
+# macOS: ScreenCaptureKit. Erst 12.0.1 baut die Swift-Brücke ohne
+# Swift-Concurrency: davor startete ein Programm außerhalb des Crates auf Apple
+# Silicon nicht ("Library not loaded: @rpath/libswift_Concurrency.dylib").
 [target.'cfg(target_os = "macos")'.dependencies]
-screencapturekit = "12"
+screencapturekit = "12.0.1"
