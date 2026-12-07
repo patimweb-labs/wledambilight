@@ -54,15 +54,15 @@ mod tests {
     #[test]
     fn kleines_bild_bleibt_wie_es_ist() {
         let b = bild(&rahmen(2, 1, vec![255, 0, 0, 0, 0, 255]), 640).unwrap();
-        assert_eq!(b.size, [2, 1]);
-        assert_eq!(b.pixels[0], egui::Color32::from_rgb(255, 0, 0));
-        assert_eq!(b.pixels[1], egui::Color32::from_rgb(0, 0, 255));
+        assert_eq!(b.resolution(), [2, 1]);
+        assert_eq!(b.pixels()[0], egui::Color32::from_rgb(255, 0, 0));
+        assert_eq!(b.pixels()[1], egui::Color32::from_rgb(0, 0, 255));
     }
 
     #[test]
     fn grosses_bild_wird_im_seitenverhaeltnis_kleiner() {
         let b = bild(&rahmen(1920, 1080, vec![7; 1920 * 1080 * 3]), 640).unwrap();
-        assert_eq!(b.size, [640, 360]);
+        assert_eq!(b.resolution(), [640, 360]);
     }
 
     #[test]
