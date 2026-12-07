@@ -19,7 +19,7 @@ path = "src/lib.rs"
 anyhow = "1"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
-mdns-sd = "0.21"
+mdns-sd = "0.22"
 dirs = "7"
 sys-locale = "0.3"
 # HTTP für Razer Chroma (localhost) und Nanoleaf (LAN); kein TLS nötig
@@ -30,7 +30,7 @@ raw-window-handle = "0.6"
 
 # Linux: xdg-desktop-portal + PipeWire (über GStreamer)
 [target.'cfg(target_os = "linux")'.dependencies]
-ashpd = { version = "0.13", features = ["screencast"] }
+ashpd = { version = "0.14", features = ["screencast"] }
 libc = "0.2"
 tokio = { version = "1", features = ["rt", "macros", "time"] }
 

@@ -15,7 +15,6 @@ use std::time::Duration;
 
 use ashpd::desktop::screencast::{CursorMode, Screencast, SelectSourcesOptions, SourceType};
 use ashpd::desktop::{CreateSessionOptions, PersistMode};
-use ashpd::enumflags2::BitFlags;
 
 use super::{frame_height, CaptureOptions, CaptureStatus, Handles};
 use crate::i18n::tr;
@@ -40,9 +39,9 @@ async fn open_stream(restore: Option<String>) -> Result<PortalStream, String> {
         .select_sources(
             &session,
             SelectSourcesOptions::default()
-                .set_sources(BitFlags::from(SourceType::Monitor))
+                .set_sources(SourceType::MONITOR)
                 .set_multiple(false)
-                .set_cursor_mode(CursorMode::Hidden)
+                .set_cursor_mode(CursorMode::HIDDEN)
                 .set_persist_mode(PersistMode::ExplicitlyRevoked)
                 .set_restore_token(restore.as_deref()),
         )
