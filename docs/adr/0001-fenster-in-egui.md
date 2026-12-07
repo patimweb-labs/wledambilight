@@ -13,7 +13,7 @@ Nutzers: das Projekt „zu einem reinen Rust-Projekt machen“, wie crosspoint.
 
 ## Entscheidung
 
-1. **egui 0.37 mit eframe (glow, AccessKit)**, aufgebaut wie
+1. **egui 0.38 mit eframe (glow, AccessKit)**, aufgebaut wie
    `crosspoint/crates/fenster`: `modell.rs` (Summentypen, `Aktion`),
    `logik.rs` (führt Aktionen aus, rechnet, getestet), `ansichten/`
    (`render(modell) → Aktionen`), `bausteine.rs` (Knöpfe, Schalter, Regler,
