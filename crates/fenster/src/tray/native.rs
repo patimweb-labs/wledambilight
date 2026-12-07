@@ -9,6 +9,7 @@
 //! Zustände in [`TrayZustand`].
 
 use std::cell::Cell;
+use std::sync::Arc;
 
 use tray_icon::menu::{CheckMenuItem, Menu, MenuEvent, MenuItem, PredefinedMenuItem};
 use tray_icon::{MouseButton, MouseButtonState, TrayIcon, TrayIconBuilder, TrayIconEvent};
@@ -75,8 +76,10 @@ impl Tray {
                 return None;
             }
         };
+        // Seit muda 0.22 nimmt der Menühandler ein `Arc<dyn Fn>` statt des
+        // Closures selbst: muda merkt sich den Handler im Menüobjekt.
         let s = z.clone();
-        MenuEvent::set_event_handler(Some(move |e: MenuEvent| {
+        MenuEvent::set_event_handler(Some(Arc::new(move |e: MenuEvent| {
             if e.id == ZEIGEN {
                 s.senden(Befehl::Zeigen);
             } else if e.id == ANHALTEN {
@@ -90,7 +93,7 @@ impl Tray {
                     std::process::exit(0);
                 });
             }
-        }));
+        })));
         let s = z.clone();
         TrayIconEvent::set_event_handler(Some(move |e: TrayIconEvent| {
             // Windows: Linksklick auf das Symbol holt das Fenster zurück.
