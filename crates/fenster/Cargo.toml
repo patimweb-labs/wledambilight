@@ -17,7 +17,7 @@ path = "src/lib.rs"
 wled_ambilight = { package = "wled-ambilight-core", path = "../core" }
 # egui wie in crosspoint (ADR 0001): Renderer glow, AccessKit an, Wayland und
 # X11 werden zur Laufzeit geladen – keine -devel-Pakete beim Bauen.
-eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "accesskit", "wayland", "x11"] }
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "accesskit", "wayland", "x11"] }
 egui = { version = "0.37", default-features = false }
 # Icons und Zeichen: SVG (Lucide in `icons/`, das Logo aus `assets/`), mit resvg
 # gezeichnet und mit der Theme-Farbe eingefärbt – scharf in jeder Größe.
