@@ -18,3 +18,10 @@ updates:
       interval: monthly
     commit-message:
       prefix: ci
+    ignore:
+      # v5 verschluckt den Grund, wenn release-please scheitert: der abgelehnte
+      # GraphQL-Aufruf ist kein Error-Objekt, übrig bleibt "release-please
+      # failed:" ohne Text (googleapis/release-please-action#1223, ohne Merge
+      # geschlossen). v4.4.1 nennt den Grund. Deshalb keine großen Sprünge.
+      - dependency-name: googleapis/release-please-action
+        update-types: ["version-update:semver-major"]
