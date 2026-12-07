@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.7.2](https://github.com/patimweb-labs/wledambilight/compare/v0.7.1...v0.7.2) (2026-12-07)
+
+
+### Build and packaging
+
+* bump ashpd from 0.13.13 to 0.14.3 ([#42](https://github.com/patimweb-labs/wledambilight/issues/42)) ([4da6dac](https://github.com/patimweb-labs/wledambilight/commit/4da6dac0f4feacae0185b310923801fa72a17ff7))
+* bump eframe from 0.37.0 to 0.38.0 ([#47](https://github.com/patimweb-labs/wledambilight/issues/47)) ([5f3ee35](https://github.com/patimweb-labs/wledambilight/commit/5f3ee35664df8abc0566cf3fd346313b89eac8a9))
+* bump mdns-sd from 0.21.6 to 0.22.0 ([#39](https://github.com/patimweb-labs/wledambilight/issues/39)) ([851504c](https://github.com/patimweb-labs/wledambilight/commit/851504c8eee55cc0285c5384b055af8d46d6c0d4))
+* bump mdns-sd from 0.22.0 to 0.22.1 in the cargo-patch group ([#45](https://github.com/patimweb-labs/wledambilight/issues/45)) ([753eadf](https://github.com/patimweb-labs/wledambilight/commit/753eadf73092d7f017569990817a453825448bda))
+* bump screencapturekit from 11.1.1 to 12.0.1 ([#40](https://github.com/patimweb-labs/wledambilight/issues/40)) ([9c82c81](https://github.com/patimweb-labs/wledambilight/commit/9c82c81b9006ddde12bc67cd6c249b24220d666a))
+* bump the cargo-patch group with 3 updates ([#38](https://github.com/patimweb-labs/wledambilight/issues/38)) ([9795821](https://github.com/patimweb-labs/wledambilight/commit/97958216c09c2763928d406a2a54a1dd4b2e1fce))
+* bump tray-icon from 0.25.1 to 0.27.0 ([#41](https://github.com/patimweb-labs/wledambilight/issues/41)) ([ab0db36](https://github.com/patimweb-labs/wledambilight/commit/ab0db36aef2910b7c29d134672efc71df6f01da8))
+* bump tray-icon from 0.27.0 to 0.28.0 ([#48](https://github.com/patimweb-labs/wledambilight/issues/48)) ([dcb8280](https://github.com/patimweb-labs/wledambilight/commit/dcb8280fd7fcffec874c38509177e491e0c295de))
+* bump windows-sys from 0.61.2 to 0.101.0 ([#46](https://github.com/patimweb-labs/wledambilight/issues/46)) ([85a40a0](https://github.com/patimweb-labs/wledambilight/commit/85a40a0e6862dd678695747ea98831ee50f391a8))
+
 ## [0.7.1](https://github.com/patimweb-labs/wledambilight/compare/v0.7.0...v0.7.1) (2026-11-22)
 
 
