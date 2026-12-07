@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/patimweb-labs/wledambilight/compare/v0.7.2...v0.7.3) (2026-12-07)
+
+
+### Bug fixes
+
+* Code-Flächen folgen den Tokens ([#50](https://github.com/patimweb-labs/wledambilight/issues/50)) ([3e93448](https://github.com/patimweb-labs/wledambilight/commit/3e93448384f5105a0b304db5a3f73b5e129493a3))
+
 ## [0.7.2](https://github.com/patimweb-labs/wledambilight/compare/v0.7.1...v0.7.2) (2026-12-07)
 
 
